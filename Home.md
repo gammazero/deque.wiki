@@ -1,4 +1,4 @@
-# Deque Diagram
+## Deque Diagram
 ![deque diagram](images/deque.png)
 
-Note: Actual size is always power of 2.
+Note: Actual buffer size is always power of 2.
